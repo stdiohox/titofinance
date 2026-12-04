@@ -28,7 +28,7 @@ export const TITO_PERSONAL_WHATSAPP = 'https://wa.me/2348067132772'
  * constants to be the only copies.
  */
 export const WHATSAPP_GROUP_INVITE =
-  'https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t'
+  'https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2'
 
 /** Offered as the fallback when a submission fails. */
 export const WHATSAPP_DIRECT = WHATSAPP_GROUP_INVITE
@@ -37,12 +37,12 @@ export const WHATSAPP_DIRECT = WHATSAPP_GROUP_INVITE
 export const WHATSAPP_ENTRY_GROUP = WHATSAPP_GROUP_INVITE
 
 /**
- * The retirement funnel has its own group, separate from the site-wide invite
- * above. Every WhatsApp link on RetirementPage - and the prompt shown after the
+ * Since 2026-12-04 the retirement funnel uses the same group as the rest of the
+ * site. Every WhatsApp link on RetirementPage - and the prompt shown after the
  * retirement intake form is submitted - points here.
  */
 export const RETIREMENT_GROUP_INVITE =
-  'https://chat.whatsapp.com/FBbpXrTqZMdE1hzgocOKfp?s=cl&p=i&mlu=4&ilr=4'
+  'https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2'
 
 export type FormType = 'beginner_portfolio' | 'closed_group'
 

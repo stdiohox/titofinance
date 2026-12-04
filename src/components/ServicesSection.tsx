@@ -207,7 +207,7 @@ export default function ServicesSection() {
                   A beginner-friendly class designed to help you understand the stock market, how stocks work, and what you need to know before you start investing.
                 </p>
                 <a
-                  href="https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t"
+                  href="https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`${FOCUS_RING} focus-visible:outline-[#C9A84C]`}

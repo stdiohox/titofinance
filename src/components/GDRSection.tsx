@@ -135,7 +135,7 @@ export default function GDRSection() {
 
           <br />
           <a
-            href="https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t"
+            href="https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2"
             target="_blank"
             rel="noopener noreferrer"
             style={{

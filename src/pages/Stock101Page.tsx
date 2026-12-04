@@ -33,7 +33,7 @@ const eyebrow: CSSProperties = {
   marginBottom: '1rem',
 }
 
-const WHATSAPP = 'https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t'
+const WHATSAPP = 'https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2'
 
 // ── Data (all existing copy preserved) ─────────────────────────
 const modules = [
@@ -67,7 +67,7 @@ const footerSocials: { label: string; href: string; Icon: IconType }[] = [
   { label: 'Twitter', href: 'https://x.com/titofinance?s=21', Icon: FaXTwitter },
   { label: 'Facebook', href: 'https://www.facebook.com/Titobifinance', Icon: FaFacebook },
   { label: 'TikTok', href: 'https://www.tiktok.com/@titofinance', Icon: FaTiktok },
-  { label: 'WhatsApp', href: 'https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t', Icon: FaWhatsapp },
+  { label: 'WhatsApp', href: 'https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2', Icon: FaWhatsapp },
 ]
 
 const footerNavigate = [
@@ -536,7 +536,7 @@ function RegisterForm() {
           >
             {/* Primary CTA — Join WhatsApp Group */}
             <a
-              href="https://chat.whatsapp.com/ExWenty0nsYHGFK4UZbi2t?mode=gi_t"
+              href="https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2"
               target="_blank"
               rel="noopener noreferrer"
               style={{
