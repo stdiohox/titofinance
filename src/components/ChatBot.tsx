@@ -21,7 +21,7 @@ const QUICK_REPLIES = [
   'Our Services',
   'The GDR Strategy',
   'Book a Call',
-  'Join Free Group',
+  'Follow on WhatsApp',
   'Who is Titobi?',
 ]
 
@@ -39,9 +39,9 @@ const RESPONSES: Record<string, Omit<Message, 'role'>> = {
     text: 'Great! Click below to reach Tito directly on WhatsApp and book your call. 👇',
     action: { label: 'Chat on WhatsApp →', href: WHATSAPP },
   },
-  'Join Free Group': {
-    text: 'Tito\'s Stock 101 group is free and runs monthly. Join here 👇',
-    action: { label: 'Join WhatsApp Group →', href: GROUP },
+  'Follow on WhatsApp': {
+    text: 'Tito\'s Stock 101 class is free and runs monthly. Follow his WhatsApp channel for updates 👇',
+    action: { label: 'Follow the Channel →', href: GROUP },
   },
   'Who is Titobi?': {
     text: 'Titobi Oreolorun — known as Teetobee — is a Personal Finance Coach and Financial Instructor. He built his foundation inside GTBank and Zenith Bank before founding JustUsedTech and co-founding Aangoo Finance. He holds a WashU Olin MBA and has visited 15+ countries. Today he helps everyday people build wealth on purpose using his GDR strategy.',

@@ -448,7 +448,7 @@ function ApplyForm() {
               rel="noopener noreferrer"
               style={{ color: FOREST, fontWeight: 500 }}
             >
-              Or message Tito on WhatsApp →
+              Or follow Tito on WhatsApp →
             </a>
           </div>
         )}
@@ -456,7 +456,7 @@ function ApplyForm() {
         <p style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '13px', color: STONE, textAlign: 'center', marginTop: '1rem' }}>
           Prefer WhatsApp?{' '}
           <a href={WHATSAPP_DIRECT} target="_blank" rel="noopener noreferrer" style={{ color: GOLD, textDecoration: 'none' }}>
-            Chat with Tito directly →
+            Follow Tito's channel →
           </a>
         </p>
       </form>
@@ -505,7 +505,7 @@ function ApplyForm() {
                 </p>
 
                 {/* PRIMARY, and this is a reversal.
-                     Joining the group used to be an 11px letter-spaced caps
+                     Following the channel used to be an 11px letter-spaced caps
                      link sitting under a solid button, which is the treatment
                      this codebase uses for "you probably do not want this".
                      But the team follows up on their own schedule, whereas the
@@ -539,7 +539,7 @@ function ApplyForm() {
                   }}
                 >
                   <FaWhatsapp size={19} color="#25D366" aria-hidden />
-                  Join the free community →
+                  Follow Tito on WhatsApp →
                 </a>
 
                 {/* Demoted to a text link. Going home is the exit, not the

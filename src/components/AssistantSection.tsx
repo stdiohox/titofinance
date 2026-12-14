@@ -6,7 +6,7 @@ import { TITO_PERSONAL_WHATSAPP } from '@/lib/forms'
  * pitch on the left, the chat on the right. As a single 480px column it sat
  * in the middle of a 1440px page with ~480px of empty ivory either side.
  * The sentence under the heading only names what the quick replies already
- * answer (services, GDR, the free group, who Titobi is).
+ * answer (services, GDR, the WhatsApp channel, who Titobi is).
  */
 export default function AssistantSection() {
   return (

@@ -28,8 +28,8 @@ import { WHATSAPP_GROUP_INVITE } from '@/lib/forms'
  * This pass promotes The Millionaire Session on Sunday 27 September, 7PM.
  *
  * It previously promoted the Beginner's Portfolio Class and sent the reader to
- * that page's apply form. The CTA now leaves the site for the WhatsApp group,
- * because "Join the Community" has exactly one honest destination and it is not
+ * that page's apply form. The CTA now leaves the site for the WhatsApp channel,
+ * because "Follow on WhatsApp" has exactly one honest destination and it is not
  * a form. Everything the old version did to make an in-page fragment link
  * behave - the route check, the prevented jump, the deferred scroll - is gone
  * with it. An external link needs none of that.
@@ -446,8 +446,8 @@ export function ClassAnnouncement() {
                 {SESSION_WHEN}
               </p>
 
-              {/* ONE CTA, and it leaves the site. "Join the Community" means the
-                  WhatsApp group and nothing else, so it is a plain external
+              {/* ONE CTA, and it leaves the site. "Follow on WhatsApp" means the
+                  WhatsApp channel and nothing else, so it is a plain external
                   anchor - no route check, no prevented jump, no deferred
                   scroll. Dismissing on click matters anyway: the tab that opens
                   is a new one, and returning to a still-covered page would be a
@@ -470,7 +470,7 @@ export function ClassAnnouncement() {
                   boxShadow: '0 4px 20px rgba(26, 58, 22, 0.25)',
                 }}
               >
-                Join the Community
+                Follow on WhatsApp
                 <svg
                   width="16"
                   height="16"
