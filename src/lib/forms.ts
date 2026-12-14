@@ -21,14 +21,16 @@ export const TITO_PERSONAL_WHATSAPP = 'https://wa.me/2348067132772'
 
 /**
  * Every other WhatsApp link in the site (community, Stock 101, form
- * follow-ups) points at this one group invite; the two names below are kept
+ * follow-ups) points at this one link: since 2026-12-14 it is Tito's WhatsApp
+ * channel, not a group invite (the constant keeps its old name so callers did
+ * not have to change). The two names below are kept
  * so callers did not have to change, but they are the same URL. Many
  * components still spell the literal out rather than importing it, so if the
  * invite rotates again, grep for chat.whatsapp.com rather than trusting these
  * constants to be the only copies.
  */
 export const WHATSAPP_GROUP_INVITE =
-  'https://chat.whatsapp.com/Dwp6V8eKyGR3xgBhiO86Q5?s=cl&p=a&mlu=4&ilr=4&iam=2'
+  'https://whatsapp.com/channel/0029Vb5ESAs23n3lnjh78a0w'
 
 /** Offered as the fallback when a submission fails. */
 export const WHATSAPP_DIRECT = WHATSAPP_GROUP_INVITE
