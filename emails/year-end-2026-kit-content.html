@@ -13,49 +13,35 @@
   Two CTAs by design: the WhatsApp Channel is primary (solid green), the
   Pockitly waitlist is secondary (outlined) so they do not compete.
 
+  The announcement card at the top is year-end-2026-flyer.jpg (1080x1350,
+  built from emails/assets/year-end-2026-flyer.html). It must be deployed to
+  www.titofinance.com/email/ before this goes out. It already carries the
+  date, so the body has no date chip - the chip would only repeat it.
+
   No placeholder hrefs anywhere, commented or not: Kit validates every href.
-  Only the calendar glyph is used - it is the one already hosted that fits.
 -->
 <div class="kit-content" style="font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">
 
   <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Dear Investor,</p>
   <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Thank you for riding with us in 2026. We&rsquo;ve come this far because of you.</p>
 
-  <!-- Section 1: the move -->
-  <h2 style="margin:32px 0 12px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1.4;color:#2A5A3C;text-transform:uppercase;letter-spacing:1px;">We&rsquo;re Moving</h2>
-
-  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">As we enter 2027, our communication is changing. From <strong style="font-weight:600;color:#1A1A15;">January 1</strong>, updates will come through our WhatsApp Channel instead of the groups.</p>
-
-  <!-- DATE CHIP. Hosted PNG glyph, never inline SVG: Gmail strips SVG,
-       Outlook mangles icon fonts, Gmail blocks data: URIs. alt="" so a
-       blocked-image client shows nothing rather than broken alt text - the
-       label beside it already carries the meaning. -->
-  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;width:100%;margin:0 0 20px;">
+  <!-- ANNOUNCEMENT CARD. Hosted on the site like the other flyers. Source:
+       emails/assets/year-end-2026-flyer.html. Linked to the Channel, so the
+       card itself is a tap target. -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;margin:28px 0 32px;">
     <tr>
-      <td style="padding:0;">
-        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;width:100%;background-color:#F0F4F1;border-left:3px solid #C8A96E;border-radius:2px;">
-          <tr>
-            <td style="padding:14px 16px;">
-              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
-                <tr>
-                  <td width="44" style="width:44px;padding-right:12px;vertical-align:middle;">
-                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
-                      <tr>
-                        <td width="28" height="28" align="center" valign="middle" bgcolor="#1A3D28" style="width:28px;height:28px;background-color:#1A3D28;border-radius:14px;text-align:center;">
-                          <img src="https://www.titofinance.com/email/icons/calendar.png" width="16" height="16" alt="" style="display:block;margin:0 auto;width:16px;height:16px;border:0;outline:none;" />
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                  <td style="vertical-align:middle;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;color:#1A1A15;letter-spacing:0.2px;line-height:1.4;">From 1 January 2027, all updates come through the Channel</td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-        </table>
+      <td align="center" style="text-align:center;">
+        <a href="https://whatsapp.com/channel/0029Vb5ESAs23n3lnjh78a0w" target="_blank" style="text-decoration:none;border:0;">
+          <img src="https://www.titofinance.com/email/year-end-2026-flyer.jpg" alt="Tito Finance &mdash; Thank you for 2026. We&rsquo;re moving. From 1 January 2027, updates will come through our WhatsApp Channel instead of the groups. Merry Christmas, and a happy new year." width="420" style="display:block;margin:0 auto;width:100%;max-width:420px;height:auto;border:0;outline:none;text-decoration:none;border-radius:3px;" />
+        </a>
       </td>
     </tr>
   </table>
+
+  <!-- Section 1: the move -->
+  <h2 style="margin:32px 0 12px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1.4;color:#2A5A3C;text-transform:uppercase;letter-spacing:1px;">What&rsquo;s Changing</h2>
+
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">As we enter 2027, our communication is changing. From <strong style="font-weight:600;color:#1A1A15;">January 1</strong>, updates will come through our WhatsApp Channel instead of the groups.</p>
 
   <p style="margin:0 0 8px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">If you haven&rsquo;t joined yet, please do so now so you don&rsquo;t miss anything.</p>
 
