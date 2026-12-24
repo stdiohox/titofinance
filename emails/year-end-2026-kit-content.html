@@ -1,0 +1,126 @@
+<!--
+  Year-end 2026 / channel move - CONTENT BLOCK ONLY.
+
+  Subject:      Thank you for 2026. We're moving!
+  Preview text: From 1 January, updates come through our WhatsApp Channel - and the new app is nearly here.
+  Send:         December 2026, before the 31st (the copy says "as we enter 2027").
+
+  Paste into a Kit template's {{ message_content }} slot. No <html>, no <head>,
+  no shell: everything here is inlined on the element, so it survives Kit's
+  editor stripping the <style> block. Same building blocks as
+  beginners-portfolio-today-kit-content.html and retirement-join-link-kit-content.html.
+
+  Two CTAs by design: the WhatsApp Channel is primary (solid green), the
+  Pockitly waitlist is secondary (outlined) so they do not compete.
+
+  No placeholder hrefs anywhere, commented or not: Kit validates every href.
+  Only the calendar glyph is used - it is the one already hosted that fits.
+-->
+<div class="kit-content" style="font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">
+
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Dear Investor,</p>
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Thank you for riding with us in 2026. We&rsquo;ve come this far because of you.</p>
+
+  <!-- Section 1: the move -->
+  <h2 style="margin:32px 0 12px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1.4;color:#2A5A3C;text-transform:uppercase;letter-spacing:1px;">We&rsquo;re Moving</h2>
+
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">As we enter 2027, our communication is changing. From <strong style="font-weight:600;color:#1A1A15;">January 1</strong>, updates will come through our WhatsApp Channel instead of the groups.</p>
+
+  <!-- DATE CHIP. Hosted PNG glyph, never inline SVG: Gmail strips SVG,
+       Outlook mangles icon fonts, Gmail blocks data: URIs. alt="" so a
+       blocked-image client shows nothing rather than broken alt text - the
+       label beside it already carries the meaning. -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;width:100%;margin:0 0 20px;">
+    <tr>
+      <td style="padding:0;">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;width:100%;background-color:#F0F4F1;border-left:3px solid #C8A96E;border-radius:2px;">
+          <tr>
+            <td style="padding:14px 16px;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                <tr>
+                  <td width="44" style="width:44px;padding-right:12px;vertical-align:middle;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">
+                      <tr>
+                        <td width="28" height="28" align="center" valign="middle" bgcolor="#1A3D28" style="width:28px;height:28px;background-color:#1A3D28;border-radius:14px;text-align:center;">
+                          <img src="https://www.titofinance.com/email/icons/calendar.png" width="16" height="16" alt="" style="display:block;margin:0 auto;width:16px;height:16px;border:0;outline:none;" />
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td style="vertical-align:middle;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;color:#1A1A15;letter-spacing:0.2px;line-height:1.4;">From 1 January 2027, all updates come through the Channel</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 8px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">If you haven&rsquo;t joined yet, please do so now so you don&rsquo;t miss anything.</p>
+
+  <!-- PRIMARY CTA. A table, not a styled <a>: Outlook ignores padding on an
+       inline element, so the padding lives on the <td> and the <a> fills it. -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;margin:24px 0 12px;">
+    <tr>
+      <td align="center" style="text-align:center;">
+        <table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate;margin:0 auto;">
+          <tr>
+            <td class="cta-td" align="center" bgcolor="#1A3D28" style="background-color:#1A3D28;border:2px solid #C8A96E;border-radius:3px;padding:16px 40px;text-align:center;">
+              <a href="https://whatsapp.com/channel/0029Vb5ESAs23n3lnjh78a0w" target="_blank" style="display:inline-block;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600;line-height:1;color:#FFFFFF;text-decoration:none;border:0;text-transform:uppercase;letter-spacing:1.5px;">Join the WhatsApp Channel</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 32px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.6;color:#6B7168;text-align:center;">Or copy this link: <a href="https://whatsapp.com/channel/0029Vb5ESAs23n3lnjh78a0w" target="_blank" style="color:#2A5A3C;font-weight:600;text-decoration:none;">whatsapp.com/channel/0029Vb5ESAs23n3lnjh78a0w</a></p>
+
+  <!-- Divider -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;margin:32px 0;">
+    <tr>
+      <td style="border-top:1px solid #E2E8E3;font-size:0;line-height:0;height:1px;">&nbsp;</td>
+    </tr>
+  </table>
+
+  <!-- Section 2: the app -->
+  <h2 style="margin:0 0 12px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;line-height:1.4;color:#2A5A3C;text-transform:uppercase;letter-spacing:1px;">Our New App Is Coming</h2>
+
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Our new app is also coming soon for the <strong style="font-weight:600;color:#1A1A15;">TSI Challenge</strong>, our savings and investment challenge.</p>
+  <p style="margin:0 0 8px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Join the waitlist to be among the first to get access.</p>
+
+  <!-- SECONDARY CTA. Outlined, not solid, so it does not compete with the
+       Channel button above. bgcolor is set as well as the inline style for
+       Outlook, which ignores background-color on a <td> without it. -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;margin:24px 0 12px;">
+    <tr>
+      <td align="center" style="text-align:center;">
+        <table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate;margin:0 auto;">
+          <tr>
+            <td class="cta-td" align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;border:2px solid #1A3D28;border-radius:3px;padding:16px 40px;text-align:center;">
+              <a href="https://www.pockitly.com/" target="_blank" style="display:inline-block;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600;line-height:1;color:#1A3D28;text-decoration:none;border:0;text-transform:uppercase;letter-spacing:1.5px;">Join the Waitlist</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 24px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.6;color:#6B7168;text-align:center;">Or copy this link: <a href="https://www.pockitly.com/" target="_blank" style="color:#2A5A3C;font-weight:600;text-decoration:none;">pockitly.com</a></p>
+
+  <p style="margin:0 0 32px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;line-height:1.7;color:#1A3D28;">You don&rsquo;t want to miss it.</p>
+
+  <p style="margin:0 0 16px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">We wish you a merry Christmas and a happy new year, from all of us at the Tito Finance Community.</p>
+
+  <!-- Sign-off -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;margin:28px 0;">
+    <tr>
+      <td style="border-top:1px solid #E2E8E3;font-size:0;line-height:0;height:1px;">&nbsp;</td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 4px;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;color:#2A2A24;">Best,</p>
+  <p style="margin:0;font-family:'Poppins','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;line-height:1.6;color:#1A1A15;">Tito Oreolorun</p>
+
+</div>
