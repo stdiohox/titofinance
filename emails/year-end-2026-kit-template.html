@@ -1,0 +1,241 @@
+<!--
+  Kit LAYOUT TEMPLATE for the year-end 2026 broadcast.
+
+  This is the file that goes in Kit under Email templates > New template >
+  "Template HTML". It is NOT the message: the message is
+  year-end-2026-kit-content.html, which Kit drops into the message-content
+  slot when you write the broadcast.
+
+  Do not write Kit's variable names inside a comment. Kit substitutes them
+  wherever they appear, comments included, exactly as it validates hrefs
+  there - so a mention in a comment becomes a second copy of the email.
+
+  Built from retirement-kit-template.html, with the retirement branding
+  swapped out: header reads "A year-end note", the pill reads "2026",
+  the meta strip reads "To Our Investors", the WhatsApp share link shares the
+  Channel, and the footer line no longer claims the reader signed up for
+  Retirement Planning. The standalone "Subscribe to Money, Honestly" block is
+  gone - this list is already subscribed.
+
+  The unsubscribe and address variables are both present further down, which
+  is what Kit checks for before it will let the broadcast send.
+-->
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+  <title>Money, Honestly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!--[if mso]>
+  <noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+  <![endif]-->
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body, table, td, p, a, li, blockquote {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; display: block; }
+    body { margin: 0; padding: 0; width: 100% !important; background-color: #EDEEE9; }
+
+    .kit-content { font-family: 'Poppins', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .kit-content p {
+      margin: 0 0 18px;
+      font-family: 'Poppins', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 300;
+      color: #2A2A24;
+      line-height: 1.85;
+    }
+    .kit-content p:last-child { margin-bottom: 0; }
+    .kit-content h1, .kit-content h2, .kit-content h3 {
+      font-family: 'Poppins', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      color: #1A1A15;
+      line-height: 1.3;
+      margin: 28px 0 12px;
+    }
+    .kit-content h1 { font-size: 22px; }
+    .kit-content h2 { font-size: 18px; color: #2A5A3C; }
+    .kit-content h3 { font-size: 15px; }
+    .kit-content a {
+      color: #2A5A3C;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(42,90,60,0.35);
+    }
+    .kit-content strong { font-weight: 600; color: #1A1A15; }
+    .kit-content em { font-style: italic; }
+    .kit-content ul, .kit-content ol {
+      margin: 0 0 18px;
+      padding-left: 20px;
+      font-family: 'Poppins', -apple-system, sans-serif;
+      font-size: 15px;
+      font-weight: 300;
+      color: #2A2A24;
+      line-height: 1.85;
+    }
+    .kit-content blockquote {
+      margin: 0 0 18px;
+      padding: 18px 20px;
+      background: #111410;
+      border-left: none;
+      border-radius: 3px;
+      font-family: 'Poppins', -apple-system, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      font-style: italic;
+      color: #FFFFFF;
+      line-height: 1.7;
+    }
+    .kit-content hr {
+      border: none;
+      border-top: 1px solid #D8DDD9;
+      margin: 28px 0;
+    }
+
+    @media only screen and (max-width: 640px) {
+      .email-container { width: 100% !important; }
+      .px-40 { padding-left: 24px !important; padding-right: 24px !important; }
+      .hero-pad { padding: 32px 24px 24px !important; }
+      .content-pad { padding: 32px 24px !important; }
+      .footer-pad { padding: 24px 20px !important; }
+      .hide-mobile { display: none !important; }
+      .edition-pill { display: none !important; }
+      .class-detail-table td { display: block !important; width: 100% !important; }
+    }
+  </style>
+</head>
+
+<body style="margin:0;padding:0;background-color:#EDEEE9;font-family:'Poppins',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;">
+
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#EDEEE9;">
+<tr><td align="center" style="padding:32px 16px 40px;">
+
+  <table class="email-container" role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="max-width:600px;width:100%;background-color:#FAFAF7;border-radius:3px;overflow:hidden;">
+
+
+    <!-- HEADER -->
+    <tr>
+      <td style="background-color:#1A3D28;padding:0;">
+
+        <div style="height:3px;background:linear-gradient(90deg,#C8A96E 0%,#E8C98E 50%,#C8A96E 100%);"></div>
+
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+          <tr>
+            <td class="hero-pad" style="padding:32px 40px 28px;vertical-align:middle;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td style="vertical-align:middle;padding-right:12px;">
+                    <svg width="36" height="34" viewBox="0 0 36 34" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+                      <rect x="0"  y="0"  width="36" height="6"  fill="#C8A96E"/>
+                      <rect x="0"  y="10" width="10" height="6"  fill="#ffffff" opacity="0.9"/>
+                      <rect x="0"  y="19" width="10" height="15" fill="#ffffff" opacity="0.9"/>
+                      <rect x="14" y="10" width="22" height="6"  fill="#ffffff" opacity="0.9"/>
+                      <rect x="14" y="19" width="16" height="6"  fill="#ffffff" opacity="0.9"/>
+                      <rect x="14" y="19" width="6"  height="15" fill="#ffffff" opacity="0.9"/>
+                    </svg>
+                  </td>
+                  <td style="vertical-align:middle;">
+                    <span style="font-family:'Poppins',-apple-system,sans-serif;font-size:14px;font-weight:700;letter-spacing:3px;color:#FFFFFF;text-transform:uppercase;line-height:1;">TITO FINANCE</span>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:20px 0 0;font-family:'Poppins',-apple-system,sans-serif;font-size:28px;font-weight:300;color:#FFFFFF;line-height:1.25;letter-spacing:-0.3px;">
+                A year-end <span style="font-weight:600;font-style:italic;">note</span>
+              </p>
+            </td>
+
+            <td class="edition-pill hide-mobile" style="padding:32px 40px 28px 0;vertical-align:bottom;text-align:right;white-space:nowrap;">
+              <span style="display:inline-block;background:rgba(200,169,110,0.15);border:1px solid rgba(200,169,110,0.4);border-radius:2px;padding:6px 14px;font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:600;color:#C8A96E;letter-spacing:1.8px;text-transform:uppercase;">
+                2026
+              </span>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+
+    <!-- META STRIP -->
+    <tr>
+      <td style="background-color:#122B1C;padding:10px 40px;" class="px-40">
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+          <tr>
+            <td>
+              <span style="font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:500;color:rgba(255,255,255,0.5);letter-spacing:1.5px;text-transform:uppercase;">
+                To Our Investors · Tito Finance
+              </span>
+            </td>
+            <td style="text-align:right;">
+              <span style="font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:400;color:rgba(255,255,255,0.35);letter-spacing:0.5px;">
+                By Tito
+              </span>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+
+    <!-- KIT CONTENT INJECTION ZONE — this is the tag Kit needs -->
+    <tr>
+      <td class="content-pad kit-content px-40" style="padding:40px 40px 36px;">
+
+        {{ message_content }}
+
+      </td>
+    </tr>
+
+
+    <!-- FOOTER -->
+    <tr>
+      <td style="background:#111410;padding:0;">
+
+        <div style="height:1px;background:linear-gradient(90deg,transparent 0%,#C8A96E 30%,#C8A96E 70%,transparent 100%);"></div>
+
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+          <tr>
+            <td class="footer-pad px-40" style="padding:28px 40px 24px;">
+
+              <p style="margin:0 0 14px;text-align:center;">
+                <a href="https://wa.me/?text=Tito%20Finance%20is%20moving%20to%20a%20WhatsApp%20Channel%20from%201%20January.%20Join%20here%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029Vb5ESAs23n3lnjh78a0w" style="font-family:'Poppins',-apple-system,sans-serif;font-size:11px;font-weight:500;color:rgba(255,255,255,0.6);text-decoration:none;letter-spacing:0.5px;">Share on WhatsApp</a>
+                <span style="color:rgba(255,255,255,0.2);margin:0 10px;">&middot;</span>
+                <a href="https://tito-finance.kit.com/" style="font-family:'Poppins',-apple-system,sans-serif;font-size:11px;font-weight:500;color:rgba(255,255,255,0.6);text-decoration:none;letter-spacing:0.5px;">Subscribe</a>
+                <span style="color:rgba(255,255,255,0.2);margin:0 10px;">&middot;</span>
+                <a href="{{ unsubscribe_url }}" style="font-family:'Poppins',-apple-system,sans-serif;font-size:11px;font-weight:500;color:rgba(255,255,255,0.6);text-decoration:none;letter-spacing:0.5px;">Unsubscribe</a>
+              </p>
+
+              <div style="height:1px;background:rgba(255,255,255,0.06);margin:0 0 14px;"></div>
+
+              <p style="margin:0 0 8px;text-align:center;font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:300;color:rgba(255,255,255,0.35);line-height:1.7;letter-spacing:0.2px;">
+                You're receiving this email because you're part of the Tito Finance Community.
+              </p>
+              <p style="margin:0 0 8px;text-align:center;font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:300;color:rgba(255,255,255,0.3);line-height:1.7;letter-spacing:0.2px;">
+                {{ address }}
+              </p>
+              <p style="margin:0;text-align:center;font-family:'Poppins',-apple-system,sans-serif;font-size:10px;font-weight:400;color:rgba(255,255,255,0.2);letter-spacing:0.5px;">
+                &copy; 2026 Money, Honestly by Tito. All rights reserved.
+              </p>
+
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+
+  </table>
+
+</td></tr>
+</table>
+
+</body>
+</html>
